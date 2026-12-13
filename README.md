@@ -1,2 +1,81 @@
-# Gym-Progress-Tracker
-A Command-line gym tracker for Windows. Log exercise names, sets, reps, weight, across each session in a four-week training block, then receive a summary on whether you progressed, plateaued, overreached or regressed, with advice on when to add weight, a fatigue warning from your secondary sets, and your notes for flagged weeks. No Python needed!
+## Download and run (Windows)
+
+1. Go to the **Releases** page of this repository and download `tracker.exe`.
+2. Put it in a folder of its own (for example, on your Desktop).
+3. Double-click it.
+4. Windows may show a blue "Windows protected your PC" box because the program is not signed. Click **More info**, then **Run anyway**.
+
+No Python or other software is needed.
+
+## How to use it
+
+- Type a week number (1 to 4) to log a session, then enter each exercise: number of sets, reps and weight (in kg) for each set, and an optional note.
+- Type `sum` to see your progress report.
+- Type `over` to exit.
+
+## What the report shows
+
+- Whether each exercise Progressed, Stagnated, Regressed or Overreached compared with the previous week
+- Advice: "Ready to increase weight" or "Keep building reps"
+- A fatigue signal from your first back-off set: No flag, Early watch or Red flag
+- Your exercise notes for any week that was Regressed, Overreached or fatigue-flagged
+
+## Example output
+
+```
+--- SUMMARY CHECK ---
+
+Session notes:
+  Week 1:
+    - Slept poorly the night before
+  Week 2:
+    - Felt more energetic
+    - Had more to eat for breakfast
+  Week 4:
+    - Slept 8 hours the night before
+
+chestpress
+  Week 1 -> Week 2: Progressed (+1 rep)
+  Week 2 -> Week 3: Overreached (+2.5 kg, -3 reps)
+  Week 3 -> Week 4: Progressed (+1 rep)
+  Advice: Keep building reps
+  Week 1 (secondary e1RM 64.17): Starting point
+  Week 2 (secondary e1RM 67.83): No flag
+  Week 3 (secondary e1RM 64.21): Early watch
+  Week 4 (secondary e1RM 65.17): No flag
+  Overall fatigue: Early watch
+Notes for flagged weeks: 
+ Week 3: 
+Decided to just go for the weight increase
+felt strain in shoulder
+
+latpulldown
+  Week 1 -> Week 2: Stagnant (no change)
+  Advice: Keep building reps
+  Week 1 (secondary e1RM 35.00): Starting point
+  Week 2 (secondary e1RM 35.00): No flag
+  Overall fatigue: No flag
+
+tbarrow
+  Week 1 -> Week 2: Progressed (+1 rep)
+  Week 2 -> Week 3: Progressed (+5.0 kg, -3 reps)
+  Week 3 -> Week 4: Stagnant (no change)
+  Advice: Keep building reps
+  Week 1 (secondary e1RM 31.67): Starting point
+  Week 2 (secondary e1RM 32.08): No flag
+  Week 3 (secondary e1RM 36.00): No flag
+```
+
+## Your data
+
+Your sessions are saved in a file called `gym_data.json`, which the program creates next to itself the first time you save a session. Keep the program and that file in the same folder. Delete the file to start fresh.
+
+## Known limitations
+
+- Typing letters instead of a number at the sets, reps or weight prompts crashes the program, and that session is lost.
+- Logging a week lower than your previous one asks whether to start a new block. Saying yes deletes all your saved sessions.
+- Tested on Windows only.
+
+## Run from source
+
+Requires Python 3. Download the project and run `python tracker.py`.
