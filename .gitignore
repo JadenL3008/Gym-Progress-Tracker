@@ -1,0 +1,5 @@
+gym_data.json
+__pycache__/
+dist/
+build/
+*.spec
