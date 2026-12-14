@@ -75,7 +75,3 @@ Your sessions are saved in a file called `gym_data.json`, which the program crea
 - Typing letters instead of a number at the sets, reps or weight prompts crashes the program, and that session is lost.
 - Logging a week number lower than your previous one start a new training block, after confirmation of this action, it deletes previous saved sessions.
 - Built for Windows only.
-
-## Run from source
-
-Requires Python 3. Download the project and run `python tracker.py`.
