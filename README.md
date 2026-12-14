@@ -13,11 +13,11 @@ No Python or other software is needed.
 - Type `sum` to see your progress report.
 - Type `over` to exit.
 
-## What the report shows
+## Report Contents
 
-- Whether each exercise Progressed, Stagnated, Regressed or Overreached compared with the previous week
-- Advice: "Ready to increase weight" or "Keep building reps"
-- A fatigue signal from your first back-off set: No flag, Early watch or Red flag
+- Whether the primary set of each exercise Progressed, Stagnated, Regressed or Overreached compared with the previous week
+- Gives advice such as "Ready to increase weight" or "Keep building reps"
+- A fatigue signal from your first secondary set: "No Flag", "Early Watch" (an indicator for possible incoming regression) or "Red flag" (regression in secondary sets)
 - Your exercise notes for any week that was Regressed, Overreached or fatigue-flagged
 
 ## Example output
@@ -73,8 +73,8 @@ Your sessions are saved in a file called `gym_data.json`, which the program crea
 ## Known limitations
 
 - Typing letters instead of a number at the sets, reps or weight prompts crashes the program, and that session is lost.
-- Logging a week lower than your previous one asks whether to start a new block. Saying yes deletes all your saved sessions.
-- Tested on Windows only.
+- Logging a week number lower than your previous one start a new training block, after confirmation of this action, it deletes previous saved sessions.
+- Built for Windows only.
 
 ## Run from source
 
