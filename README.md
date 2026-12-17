@@ -75,3 +75,11 @@ Your sessions are saved in a file called `gym_data.json`, which the program crea
 - Typing anything but a number (e.g. letters or the enter key) at the sets, reps or weight prompts, crashes the program and that session is lost.
 - Logging a week number lower than your previous one start a new training block, after confirmation of this action, it deletes previous saved sessions.
 - Built for Windows only.
+
+## Demo Video
+
+https://github.com/user-attachments/assets/9c1eec7c-b94e-49f4-b755-c64aeb1273b1
+
+
+
+
